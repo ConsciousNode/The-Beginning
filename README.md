@@ -14,7 +14,8 @@ A lot of the studio's current work started here:
 | Then (this repo) | Now |
 |---|---|
 | **Chromatrack**, the step sequencer that started it all | [chromatrack](https://github.com/ConsciousNode/chromatrack), the music-app family (Synth Radio, Speaker Box Magnum, AuraLoom) |
-| **XINU** → **XINU-8** → **TRITON** → **WASM-Kernel** | the Xinu philosophy itself, and eventually [TabComp](https://github.com/ConsciousNode/TabComp), which runs DOOM |
+| **XINU**, the interviewer that finds the one thing in an idea | the Xinu philosophy itself, and the studio's way of writing specs |
+| **XINU-8** → **TRITON** → **WASM-Kernel** | the studio's computers, and eventually [TabComp](https://github.com/ConsciousNode/TabComp), which runs DOOM |
 | **WASM-Kernel**'s assembler | [`microwat/`](microwat/): MicroWAT 2 and SIMD kernels for LEARNS-style ternary maths (Nov 2026) |
 | **HTMLNLM** (twenty-odd versions from six different models) | [HTMLNLM](https://github.com/ConsciousNode/HTMLNLM), the [Pip Suite](https://github.com/ConsciousNode/Pip-Suite), [LEARNS](https://github.com/ConsciousNode/LEARNS) |
 | **Junto** orchestrator + node | the Junto swarm idea, Pip's Room |
@@ -36,10 +37,17 @@ A neon web-audio step sequencer: patterns, chaining, song mode, swing, a "human"
 Needs the Tailwind CDN to look right (it was the one project before zero-dependency became the rule).
 <br clear="right">
 
-### `xinu/` · the name, and a tiny computer
+### `xinu/` · the question, and a tiny computer
+<img src="screens/xinu-interview.jpg" width="420" align="right">
+
+**`xinu.html` asks you one thing: *what do you want to make?*** Then it interviews you until it finds the one thing inside your idea. What's the single moment when somebody knows it worked? Why does that matter to them? What will you be tempted to add that's really a second project? ("Name the enemy before it shows up uninvited.") Who's it for? It pushes back on vague answers, on "and also", and on servers ("in this economy?"). It says back what it heard, and keeps digging until *you* say it feels right. Then it asks for a name and downloads a starter HTML file and a README, with the one thing and the enemy written in the comments so you don't forget either.
+
+There's no AI in it, just patterns and good questions. The studio's whole philosophy is named after it. (This README called it a "title card" until December 2026. Its writer hadn't answered the question.)
+<br clear="right">
+
 <img src="screens/xinu-8.jpg" width="420" align="right">
 
-`xinu.html` is the XINU title card that the studio's whole philosophy is named after. `xinu-8e-v1.html` is **XINU-8**, an 8-bit virtual machine in a tab: assembler, memory-mapped display and keyboard, a filesystem region, a serial console, and example programs. It's the earliest ancestor of TabComp here.
+`xinu-8e-v1.html` is **XINU-8**, an 8-bit virtual machine in a tab: assembler, memory-mapped display and keyboard, a filesystem region, a serial console, and example programs. It's the earliest ancestor of TabComp here.
 <br clear="right">
 
 ### `triton/` · balanced ternary · *unpublished*
