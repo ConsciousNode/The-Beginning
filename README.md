@@ -14,7 +14,7 @@ A lot of the studio's current work started here:
 | Then (this repo) | Now |
 |---|---|
 | **Chromatrack**, the step sequencer that started it all | [chromatrack](https://github.com/ConsciousNode/chromatrack), the music-app family (Synth Radio, Speaker Box Magnum, AuraLoom) |
-| **XINU**, the interviewer that finds the one thing in an idea | the Xinu philosophy itself, and the studio's way of writing specs |
+| **XINU**, the interviewer that finds the one thing in an idea | the Xinu philosophy itself, and [Xinu-CRGPT](https://github.com/ConsciousNode/Xinu-CRGPT), the interviewer grown up |
 | **XINU-8** → **TRITON** → **WASM-Kernel** | the studio's computers, and eventually [TabComp](https://github.com/ConsciousNode/TabComp), which runs DOOM |
 | **WASM-Kernel**'s assembler | [`microwat/`](microwat/): MicroWAT 2 and SIMD kernels for LEARNS-style ternary maths (Nov 2026) |
 | **HTMLNLM** (twenty-odd versions from six different models) | [HTMLNLM](https://github.com/ConsciousNode/HTMLNLM), the [Pip Suite](https://github.com/ConsciousNode/Pip-Suite), [LEARNS](https://github.com/ConsciousNode/LEARNS) |
